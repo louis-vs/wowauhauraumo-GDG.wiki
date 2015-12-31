@@ -1,0 +1,1 @@
+This page will detail the stats of all party members (located in PartyMember.java) and how they should function.
