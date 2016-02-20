@@ -13,6 +13,7 @@ Some examples include:
 * Lava/Ice - deal one damage to all party members for each step
 * Door - opens when the player walks through, but may require a key
 * Portal - see below
+
 ### Portals
 Portals are a special kind of map object that cause an update of the map, moving the player to a new tile map. These are mostly used to travel from the overworld to a dungeon or town, and to travel between layers in dungeons.
 ## Battles
